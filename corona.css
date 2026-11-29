@@ -301,10 +301,10 @@ html[data-tema="bn"] .ct-modulo .errore { color: #B3261E; }
 .v-corpo.P .v-scorri { width: min(400px, 100%); border-radius: 30px; }
 .v-pagina img { display: block; width: 100%; height: auto; }
 /* 29/11/2026 · da telefono le schermate del gestionale (solo versione computer) restavano a 360 px: testo minuscolo e metà riquadro vuoto.
-   Ora sono più larghe e si fanno scorrere con il dito, in orizzontale e in verticale. */
+   Ora la schermata sta intera nella larghezza e il riquadro è alto quanto lei (niente fascia vuota, niente taglio a destra). */
 @media (max-width: 720px) {
-  .v-corpo.L.senza-tel .v-scorri { overflow: auto; -webkit-overflow-scrolling: touch; }
-  .v-corpo.L.senza-tel .v-pagina { width: 800px; }
+  .v-corpo.L.senza-tel { align-items: center; }
+  .v-corpo.L.senza-tel .v-scorri { height: auto; max-height: 100%; }
 }
 .v-pie { display: flex; justify-content: center; align-items: center; gap: 18px; }
 
