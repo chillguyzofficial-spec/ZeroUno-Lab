@@ -445,7 +445,7 @@
     $('[data-v-nome]').textContent = s.nome;
     const vai = $('[data-v-vai]'); vai.hidden = !s.url; vai.style.display = s.url ? '' : 'none'; if (s.url) vai.href = s.url;
     const selTipo = $('[data-v-tipo]').parentElement; selTipo.style.display = s.P ? '' : 'none';   // senza versione telefono (gestionale) il selettore non serve
-    vCorpo.className = 'v-corpo ' + V.tipo;
+    vCorpo.className = 'v-corpo ' + V.tipo + (s.P ? '' : ' senza-tel');
     $('[data-v-conta]').textContent = pad(mod(V.i, n) + 1) + ' / ' + pad(n);
     $$('[data-v-tipo]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.vTipo === V.tipo)));
     const lista = immaginiDi(v, V.tipo), chiave = lista.join('|');

@@ -618,3 +618,15 @@ html.fit-attesa .ap-scena *, html.fit-attesa .gz-scena *, html.fit-attesa .mk-r_
   header.nav .menu .voce-sotto .voce-sotto-t::after { transform: scaleX(0) !important; transition: transform .3s; }
   header.nav .menu .voce-sotto.aperto .voce-sotto-t::after { transform: scaleX(1) !important; }
 }
+
+/* 29/11/2026 · controllo finale prima degli annunci: aree da toccare da 44 px su telefono e scritte non sotto i 12 px */
+@media (max-width: 899px) {
+  header.nav .nav-prev { min-height: 44px; }
+  a.dz-more { display: inline-flex; align-items: center; min-height: 44px; }
+  figcaption a[href*="recensione-"] { display: inline-block; padding: 12px 0; }
+  .piede-fondo a, .piede-fondo [data-preferenze-cookie] { display: inline-block; padding: 12px 6px; }
+  button[data-preferenze-cookie] { display: inline-block; min-height: 44px; }
+}
+.mkp3-fatti li span { font-size: 12px !important; }
+.mkp3-t .lav-occhiello { font-size: 12px !important; }
+.ct-riga-t small { font-size: 12px; }
